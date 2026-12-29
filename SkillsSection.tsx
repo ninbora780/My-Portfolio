@@ -19,7 +19,7 @@ export const DEFAULT_SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     category: "Backend & Database",
-    skills: ["Node.js", "PostgreSQL", "Spring Boot", "REST APIs"],
+    skills: ["Spring Boot", "PostgreSQL", "REST APIs"],
   },
   {
     category: "Developer Tools & Workflow",

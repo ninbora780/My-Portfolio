@@ -1,0 +1,30 @@
+.cloudLight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(ellipse at 78% 22%, rgba(192, 26, 52, 0.22), transparent 43%),
+    radial-gradient(ellipse at 48% 88%, rgba(185, 24, 48, 0.18), transparent 48%);
+  background-size: 125% 100%;
+  background-repeat: no-repeat;
+  mix-blend-mode: screen;
+  animation: cloud-light 12s ease-in-out infinite;
+}
+
+@keyframes cloud-light {
+  0%, 100% {
+    opacity: 0.18;
+    background-position: 0% center;
+  }
+  50% {
+    opacity: 0.6;
+    background-position: 100% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloudLight {
+    animation: none;
+    opacity: 0.18;
+  }
+}
